@@ -45,16 +45,18 @@ Cross-validation ... at it's extreme it is 'leave one out'
 See 'recursive partitioning for heterogeneous causal effects'.
 
 
-- And what do we need to understand Athey's honest approach
+### And what do we need to understand Athey's 'honest' approach?
 
 
 \
 
+
+### How can we use ML for IV?
+
 Using ML to choose a (?weighted combination) of instruments in an IV approach
 
-### How can we use ML for IV
-
+## Going forward plans 
 
 DR to share a folder/file for us to annotate and comment on
 
-An online group on Yammer/facebook ... or slack?
+An online group on Yammer/facebook ... or Slack?
